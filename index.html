@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="navbar">
+  <a href="index.html"><img src="Images/R.png" alt="Netflix Logo" width="100"></a> 
+
+    <div class="buttons">
+    <button class="lang-btn">English </button>
+    <a href="signin.html">
+    <button class="sign-in-btn">Sign In</button></a>
+    </div>
+</div>
+<!-- Hero Section -->
+ <div class ="hero-section">
+    <h1>Unlimited movies, TV shows, and more.</h1>
+    <p>Starts at $5.99. Cancel anytime.</p>
+    <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    <div class="email-form">
+        <input type="email" placeholder="Email address">
+        <button class="get-started" onclick="showAlert()">Get Started</button>
+    </div>
+ </div>
+<!-- Trending Section -->
+ <section class="trending">
+  <h2>🔥📺 Trending Now</h2>
+
+  <div class="trending-container">
+
+    <div class="movie">
+      <a href="https://www.netflix.com/in/title/81040344" target="_blank">
+        <img src="Images/Squidgame.webp" alt="Squid Game">
+      </a>
+      <span class="rank">1</span>
+    </div>
+
+    <div class="movie">
+      <a href="https://www.netflix.com/in/title/82086666" target="_blank">
+        <img src="Images/APEX.webp" alt="APEX">
+      </a>
+      <span class="rank">2</span>
+    </div>
+
+    <div class="movie">
+      <a href="https://www.netflix.com/in/title/81436990" target="_blank">
+        <img src="Images/Teach you a lesson.webp" alt="Teach you a lesson">
+      </a>
+      <span class="rank">3</span>
+    </div>
+
+  </div>
+</section>
+<!--Plans Section-->
+<h2>A Plan to Suit Your Needs</h2>
+<div class="plan-container">
+  <div class="plan-card">
+    <a href="
+https://www.netflix.com/signup?serverState=Bgi3uuvcAxLpAfbp2Uxm0NlgmT2qXz7BqXhuXzQAKCeJfNpPdAcjSg0uMxG%2BLALSAIrRds9X3lsg0jblv9v2wJLtyLmYCw2ZHzVbmVyDOCcSKCkQx5VlDYPRSYupNLW75Iav0UXDbuf0%2BFOgrz0pO035gB%2F%2BdFqrrO7VkEBDzLLpQEMQDMDirNnxVkB4%2FzipLgqrp0jAdL3b7Ke3mMn6g6ZhFqF8BfOdKK3%2B%2BXoADpkbgJaOlLYmHQ8QUb%2BHlzrTtAA6%2Fto5ZqrRbEj6nhTn%2BM1fc%2BQ2VGj6fEk38GbMjYXTbKKV1utefPQahzoF8g%2BL6%2BKUGAYiDgoM%2FVU%2BUVmhNq2SZ63D" target="_blank" style="text-decoration: none; color: inherit;">
+<h2>📱Mobile</h2>
+<p>🔹 480p</p>
+<p>✔️ fair video quality</p>
+<p>✔️ for you phone or tablet</p>
+<p class="plan-price">💵$5.99/month</p>
+</a>
+  </div>
+  <div class="plan-card" style="position: relative;">
+    <a href="
+https://www.netflix.com/signup?serverState=Bgi3uuvcAxLpAfbp2Uxm0NlgmT2qXz7BqXhuXzQAKCeJfNpPdAcjSg0uMxG%2BLALSAIrRds9X3lsg0jblv9v2wJLtyLmYCw2ZHzVbmVyDOCcSKCkQx5VlDYPRSYupNLW75Iav0UXDbuf0%2BFOgrz0pO035gB%2F%2BdFqrrO7VkEBDzLLpQEMQDMDirNnxVkB4%2FzipLgqrp0jAdL3b7Ke3mMn6g6ZhFqF8BfOdKK3%2B%2BXoADpkbgJaOlLYmHQ8QUb%2BHlzrTtAA6%2Fto5ZqrRbEj6nhTn%2BM1fc%2BQ2VGj6fEk38GbMjYXTbKKV1utefPQahzoF8g%2BL6%2BKUGAYiDgoM%2FVU%2BUVmhNq2SZ63D" target="_blank" style="text-decoration: none; color: inherit;">
+<span class="most-popular">🔥Most Popular</span>
+<h2>💻Basic</h2>
+<p>720p</p>
+<p>✔️ Good Video Quality</p>
+<p>✔️ Watch on any phone, tablet, computer or TV</p>
+<p class="plan-price">💵$9.99/month</p>
+</a>
+  </div>
+  <div class="plan-card">
+    <a href="
+https://www.netflix.com/signup?serverState=Bgi3uuvcAxLpAfbp2Uxm0NlgmT2qXz7BqXhuXzQAKCeJfNpPdAcjSg0uMxG%2BLALSAIrRds9X3lsg0jblv9v2wJLtyLmYCw2ZHzVbmVyDOCcSKCkQx5VlDYPRSYupNLW75Iav0UXDbuf0%2BFOgrz0pO035gB%2F%2BdFqrrO7VkEBDzLLpQEMQDMDirNnxVkB4%2FzipLgqrp0jAdL3b7Ke3mMn6g6ZhFqF8BfOdKK3%2B%2BXoADpkbgJaOlLYmHQ8QUb%2BHlzrTtAA6%2Fto5ZqrRbEj6nhTn%2BM1fc%2BQ2VGj6fEk38GbMjYXTbKKV1utefPQahzoF8g%2BL6%2BKUGAYiDgoM%2FVU%2BUVmhNq2SZ63D" target="_blank" style="text-decoration: none; color: inherit;">
+<h2>📺Standard</h2>
+<p>🔹 1080p</p>
+<p>✔️ Great Video Quality</p>
+<p>✔️ Watch on any phone, tablet, computer or TV</p>
+<p class="plan-price">💵$15.99/month</p>
+</a>
+  </div>
+  <div class="plan-card">
+    <a href="
+https://www.netflix.com/signup?serverState=Bgi3uuvcAxLpAfbp2Uxm0NlgmT2qXz7BqXhuXzQAKCeJfNpPdAcjSg0uMxG%2BLALSAIrRds9X3lsg0jblv9v2wJLtyLmYCw2ZHzVbmVyDOCcSKCkQx5VlDYPRSYupNLW75Iav0UXDbuf0%2BFOgrz0pO035gB%2F%2BdFqrrO7VkEBDzLLpQEMQDMDirNnxVkB4%2FzipLgqrp0jAdL3b7Ke3mMn6g6ZhFqF8BfOdKK3%2B%2BXoADpkbgJaOlLYmHQ8QUb%2BHlzrTtAA6%2Fto5ZqrRbEj6nhTn%2BM1fc%2BQ2VGj6fEk38GbMjYXTbKKV1utefPQahzoF8g%2BL6%2BKUGAYiDgoM%2FVU%2BUVmhNq2SZ63D" target="_blank" style="text-decoration: none; color: inherit;">
+<h2>🎬Premium</h2>
+<p>🔹 4k+ HDR</p>
+<p>✔️ Best Video Quality</p>
+<p>✔️ Immerse sound(spatial audio)</p>
+<p>✔️ for your phone, laptop, tablet, and TV</p>
+<p class="plan-price">💵$17.99/month</p>
+</a>
+  </div>
+</div>
+
+<!-- More Reasons -->
+ <!--More Reasons to join-->
+ <section class="reasons">
+  <h2>🎯 More Reasons to Join</h2>
+  <div class="reasons-container">
+    <div class="reason-card">
+      <h3>📺Enjoy on your Tv</h3>
+      <p>Watch on smart tvs, playstations, Xbox, chromecast, Apple TV, Blu-ray players and more.</p>
+      <span class="icon">🖥️</span>
+    
+      </div>
+      <div class="reason-card">
+      <h3>📥 Download your shows to watch offline</h3>
+      <p>Save your favorite shows and movies to watch later, even without an internet connection.</p>
+      <span class="icon">💾</span>
+      </div>
+          <div class="reason-card">
+      <h3>📱Watch everywhere</h3>
+      <p>Stream unlimited movies and TV shows on your phone, table</p>t, laptop, and tv
+      <span class="icon">🎥</span>
+      </div>
+          <div class="reason-card">
+      <h3>👦Create Profiles for kids!</h3>
+      <p>Send kids on adventures with their favourite characters in a space made just for them -- free with your membership.</p>
+      <span class="icon">🎭</span>
+      </div>
+  </div>
+ </section>
+<!--Footer-->
+<div class="footer">
+  <p>Questions? Contact us call 021 93989849</p>
+  <p>
+    <a href="https://help.netflix.com/en/node/412" target="_blank">FAQ</a>
+    <a href="https://www.netflix.com/in/browse/genre/839338" target="_blank">Only on Netflix</a>
+    <a href="https://help.netflix.com/legal/privacy" target="_blank">Privacy</a>
+    <a href="https://fast.com/" target="_blank">Speed Test</a>
+  </p>
+  <p>© 2026. All rights reserved.</p>
+</div>
+</body>
+</html>

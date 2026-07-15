@@ -1,0 +1,31 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+<div class="navbar">
+  <a href="index.html"><img src="Images/R.png" alt="Netflix Logo" width="100"></a> 
+</div>
+
+<div class="login-container">
+    <h2>Login Page</h2>
+    <form id="loginForm">
+        <div class="input-group">
+            <input type="email" id="email" placeholder="Email ID" required>
+            <div class="input-group password-container">
+                <input type="password" id="password" placeholder="Password" required>
+                <span id="togglePassword">👁️</span>
+            </div>
+        </div>
+        <button type="submit">Login</button>
+        <p id="errorMessage"></p>
+    </form>
+
+</div>
+<script src="signin.js"></script>
+</body>
+</html>
